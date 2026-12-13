@@ -1,0 +1,39 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "英國陸軍醫療部年度宴會入場票（1827） / Medical Department of the Army: Annual Dinner Ticket (12 May 1827) - Wellcome Collection, EPH/1/1B",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "Medical Department of the Army: Annual Dinner Ticket is an engraved admission ticket for the annual dinner of British army medical officers held at the Thatched House Tavern in London on 12 May 1827, preserved by Wellcome Collection (EPH/1/1B). The ticket gives the chair, twelve stewards, venue, date and time, admission price and engraving credit, documenting professional sociability and organization in nineteenth-century British medicine. It is a source for medical and military medical history, occupational networks and historical printed ephemera.\n\nThe dataset transcribes both official high-resolution faces of a single physical ticket, in 23 source-linked units (21 recto reading units and two later verso inscriptions). Structured JSON, diplomatic and reading-order TXT, TEI P5 XML, a source-mark TSV and citation metadata preserve printed names and honorifics, raised abbreviations, glyph forms and layout. Later manuscript numbers and a price-like mark are distinct from original printed content. Uncertain readings are anchored. AI-assisted independent image readings and source-based adjudication were performed without human double collation or expert certification.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "英國醫學史",
+    "British Medical History",
+    "軍陣醫學史",
+    "Military Medical History",
+    "醫療職業",
+    "Medical Professions",
+    "社會史",
+    "Social History",
+    "職業網絡",
+    "Professional Networks",
+    "歷史文書",
+    "Historical Documents",
+    "倫敦",
+    "London",
+    "醫學印刷文獻",
+    "Medical Ephemera",
+    "數位人文",
+    "Digital Humanities"
+  ],
+  "doi": "10.5281/zenodo.25152083",
+  "url": "https://doi.org/10.5281/zenodo.25152083"
+}

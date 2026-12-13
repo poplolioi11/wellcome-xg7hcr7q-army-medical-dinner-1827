@@ -1,0 +1,736 @@
+{
+  "schema": "antique-trial-transcription/1",
+  "title": "英國陸軍醫療部年度宴會入場票（1827） / Medical Department of the Army: Annual Dinner Ticket (12 May 1827) - Wellcome Collection, EPH/1/1B",
+  "version": "0.2.0",
+  "publication_status": "version-doi-assigned-before-publication",
+  "quality": "all-canvas-image-adjudicated",
+  "human_full_collation": "not-performed",
+  "source": {
+    "title": "Medical Department of the Army : the annual dinner of the medical officers of the army, at the Thatched House Tavern, St. James's Street, on Saturday the 12th May 1827 : P. McGregor, esq. serjeant-surgeon to the King, in the chair.",
+    "catalogue": "https://wellcomecollection.org/works/xg7hcr7q",
+    "manifest": "https://iiif.wellcomecollection.org/presentation/v2/b16642557",
+    "manifest_sha256": "8f253a17843fbebf4e910e8e936a480e814c947daed2e4fa86481ecbc81fb000",
+    "institution": "Wellcome Collection",
+    "shelfmark": "EPH/1/1B; b16642557",
+    "language": "en"
+  },
+  "pages": [
+    {
+      "id": "https://iiif.wellcomecollection.org/presentation/b16642557/canvases/b16642557_EPH_1_1B_0001.jp2",
+      "label": "Recto - engraved event ticket",
+      "image_sha256": "bd2855e9e2b420397eb070d1dca20f4f9e8080d56ea15a9def7a530091b7d1fa",
+      "state": "reviewed",
+      "note": "The complete blackletter heading is legible amid engraved decorative flourishes; the terminal lozenge is punctuation, not an extraneous character. The three lines were all checked against the large whole crop: uppercase event announcement ends in comma, cursive venue has original hyphen and abbreviations, date has ordinal superscript. The broad curved printed chair banner, central blackletter and the separate centered STEWARDS. heading are distinct, no words repeated from ornaments. Four left-column names checked in order, using source typescript cursive strokes rather than modernizing names. Raised r in Dr and paired low abbreviation strokes retained. Four center-column names checked: surname forms and honorifics from the engraved cursive, not external biographies. All four names in right column were re-viewed at full crop. Physical differences in Dr abbreviation and ornate capital S retained with uncertainty rather than extending an ambiguous stroke into words. The lower left italic line follows its ornamental ribbon and reads Dinner to be on Table at 6 precisely. without extra words; nearby partial Ticket belongs to R08. Price line and small engraving credit checked separately. The source divider is a short low horizontal rule rather than a mid-height em dash. The small engraver credit retains long s, superscript o and the uncertain small punctuation after c; no expansion of abbreviation.",
+      "columns": [
+        {
+          "id": "p0001-r01-l001",
+          "text": "Medical Department of the Army.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "blackletter and surrounding flourishes",
+              "kind": "type-style",
+              "position": "entire heading, curls above and below",
+              "after": 0,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "heading",
+          "structural_note": "Blackletter engraved title. Extended decorative strokes and small ornamental diamonds are not extra words; diamond at Army end is terminal punctuation.",
+          "source_region_bbox": [
+            314,
+            264,
+            4963,
+            1171
+          ],
+          "region": "large-ornamental-heading"
+        },
+        {
+          "id": "p0001-r02-l001",
+          "text": "THE ANNUAL DINNER OF THE MEDICAL OFFICERS OF THE ARMY,",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "shaded slanted capitals",
+              "kind": "type-style",
+              "position": "entire line",
+              "after": 0,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            340,
+            1163,
+            4963,
+            1860
+          ],
+          "region": "announcement-and-venue-date"
+        },
+        {
+          "id": "p0001-r02-l002",
+          "text": "at the Thatched-House Tavern, St James's Street,",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "t",
+              "kind": "superscript-letter",
+              "position": "Small t raised to the right of S in St; base-line transcription includes both letters.",
+              "after": 32,
+              "certainty": "clear",
+              "display": ""
+            },
+            {
+              "form": "two short oblique marks",
+              "kind": "abbreviation-mark",
+              "position": "Two short oblique strokes below the raised t of St; attached to the abbreviation, not a separate comma.",
+              "after": 32,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "line",
+          "source_region_bbox": [
+            340,
+            1163,
+            4963,
+            1860
+          ],
+          "region": "announcement-and-venue-date",
+          "structural_note": "Raised t and paired baseline abbreviation strokes are attached to St; these strokes do not make an independent comma."
+        },
+        {
+          "id": "p0001-r02-l003",
+          "text": "On Saturday the 12th May, 1827.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "th",
+              "kind": "superscript-letter",
+              "position": "Small th raised above the baseline after 12.",
+              "after": 20,
+              "certainty": "clear",
+              "display": ""
+            },
+            {
+              "form": "two short oblique marks",
+              "kind": "abbreviation-mark",
+              "position": "Two oblique short strokes beneath the raised th after numeral 12.",
+              "after": 20,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "line",
+          "source_region_bbox": [
+            340,
+            1163,
+            4963,
+            1860
+          ],
+          "region": "announcement-and-venue-date",
+          "structural_note": "The two baseline strokes beneath 12th are abbreviation marks rather than an independent comma; the ordinal is written once."
+        },
+        {
+          "id": "p0001-r03-l001",
+          "text": "P. M’GREGOR, ESQ. Serjeant-Surgeon to the King, IN THE CHAIR.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "’",
+              "kind": "raised-abbreviation-character",
+              "position": "Elevated small curved comma-like sign following M at the start of M’GREGOR; kept as an apostrophe-like character in the text.",
+              "after": 5,
+              "certainty": "clear",
+              "display": ""
+            },
+            {
+              "form": "mixed shaded capitals and blackletter",
+              "kind": "type-style",
+              "position": "sweeping curved line; Serjeant-Surgeon and King in blackletter",
+              "after": 0,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "entry",
+          "table_cells": {
+            "name": "P. M’GREGOR",
+            "honorific": "ESQ.",
+            "title": "Serjeant-Surgeon to the King",
+            "chair_role": "IN THE CHAIR."
+          },
+          "structural_note": "One printed event chair line on curved baseline; elevated apostrophe and blackletter in the middle; do not normalize M’Gregor to McGregor in source data.",
+          "source_region_bbox": [
+            301,
+            1794,
+            4960,
+            2345
+          ],
+          "region": "curved-chair-text-and-steward-heading"
+        },
+        {
+          "id": "p0001-r03-l002",
+          "text": "STEWARDS.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "italic shaded capitals",
+              "kind": "type-style",
+              "position": "center below chair line",
+              "after": 0,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            301,
+            1794,
+            4960,
+            2345
+          ],
+          "region": "curved-chair-text-and-steward-heading"
+        },
+        {
+          "id": "p0001-r04-l001",
+          "text": "Dr M. Alexander",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "r",
+              "kind": "superscript-letter",
+              "position": "The small r is elevated to the right of the large initial D.",
+              "after": 2,
+              "certainty": "clear",
+              "display": ""
+            },
+            {
+              "form": "two short oblique marks",
+              "kind": "abbreviation-mark",
+              "position": "Two short paired oblique strokes below the raised r of Dr.",
+              "after": 2,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "person",
+          "table_cells": {
+            "name": "M. Alexander",
+            "honorific": "Dr"
+          },
+          "source_region_bbox": [
+            379,
+            2276,
+            1951,
+            3131
+          ],
+          "region": "steward-column-left"
+        },
+        {
+          "id": "p0001-r04-l002",
+          "text": "G. R. Baillie, Esq.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "person",
+          "table_cells": {
+            "name": "G. R. Baillie",
+            "honorific": "Esq."
+          },
+          "source_region_bbox": [
+            379,
+            2276,
+            1951,
+            3131
+          ],
+          "region": "steward-column-left"
+        },
+        {
+          "id": "p0001-r04-l003",
+          "text": "Dr John Clarke",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "r",
+              "kind": "superscript-letter",
+              "position": "The small r is elevated to the right of the large initial D.",
+              "after": 2,
+              "certainty": "clear",
+              "display": ""
+            },
+            {
+              "form": "two short oblique marks",
+              "kind": "abbreviation-mark",
+              "position": "Two short paired oblique strokes below the raised r of Dr.",
+              "after": 2,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "person",
+          "table_cells": {
+            "name": "John Clarke",
+            "honorific": "Dr"
+          },
+          "source_region_bbox": [
+            379,
+            2276,
+            1951,
+            3131
+          ],
+          "region": "steward-column-left"
+        },
+        {
+          "id": "p0001-r04-l004",
+          "text": "John Courtney, Esq.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "person",
+          "table_cells": {
+            "name": "John Courtney",
+            "honorific": "Esq."
+          },
+          "source_region_bbox": [
+            379,
+            2276,
+            1951,
+            3131
+          ],
+          "region": "steward-column-left"
+        },
+        {
+          "id": "p0001-r05-l001",
+          "text": "Dr John Erly",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 8,
+              "end": 12,
+              "reading": "Erly",
+              "candidates": [
+                "Erby"
+              ],
+              "reason": "Cursive surname after ornate E: r then tall narrow ascender, long final descender y; reading Erly, b form also possible."
+            }
+          ],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "r",
+              "kind": "superscript-letter",
+              "position": "The small r is elevated to the right of the large initial D.",
+              "after": 2,
+              "certainty": "clear",
+              "display": ""
+            },
+            {
+              "form": "two short oblique marks",
+              "kind": "abbreviation-mark",
+              "position": "Two short paired oblique strokes below the raised r of Dr.",
+              "after": 2,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "person",
+          "table_cells": {
+            "name": "John Erly",
+            "honorific": "Dr"
+          },
+          "source_region_bbox": [
+            1924,
+            2278,
+            3402,
+            3144
+          ],
+          "region": "steward-column-center"
+        },
+        {
+          "id": "p0001-r05-l002",
+          "text": "W. W. Fraser, Esq.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "person",
+          "table_cells": {
+            "name": "W. W. Fraser",
+            "honorific": "Esq."
+          },
+          "source_region_bbox": [
+            1924,
+            2278,
+            3402,
+            3144
+          ],
+          "region": "steward-column-center"
+        },
+        {
+          "id": "p0001-r05-l003",
+          "text": "John Glasco, Esq.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "person",
+          "table_cells": {
+            "name": "John Glasco",
+            "honorific": "Esq."
+          },
+          "source_region_bbox": [
+            1924,
+            2278,
+            3402,
+            3144
+          ],
+          "region": "steward-column-center"
+        },
+        {
+          "id": "p0001-r05-l004",
+          "text": "Henry Hamilton, Esq.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "person",
+          "table_cells": {
+            "name": "Henry Hamilton",
+            "honorific": "Esq."
+          },
+          "source_region_bbox": [
+            1924,
+            2278,
+            3402,
+            3144
+          ],
+          "region": "steward-column-center"
+        },
+        {
+          "id": "p0001-r06-l001",
+          "text": "Dr. Archibald Hair",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 3,
+              "reading": "Dr.",
+              "candidates": [
+                "Dr"
+              ],
+              "reason": "Small compact lower mark under the raised r is point-like; it may be an abbreviation stroke rather than a literal punctuation point."
+            }
+          ],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "r",
+              "kind": "superscript-letter",
+              "position": "The small r is elevated to the right of the large initial D.",
+              "after": 2,
+              "certainty": "clear",
+              "display": ""
+            },
+            {
+              "form": "point under raised r",
+              "kind": "abbreviation-mark",
+              "position": "A compact dark point-like mark below the raised r, represented by the full stop in Dr.; stroke count less distinct here than in the left or center Dr abbreviations.",
+              "after": 3,
+              "certainty": "uncertain",
+              "display": ""
+            }
+          ],
+          "source_kind": "person",
+          "table_cells": {
+            "name": "Archibald Hair",
+            "honorific": "Dr."
+          },
+          "source_region_bbox": [
+            3390,
+            2278,
+            4947,
+            3141
+          ],
+          "region": "steward-column-right"
+        },
+        {
+          "id": "p0001-r06-l002",
+          "text": "J. D. Millar, Esq.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "person",
+          "table_cells": {
+            "name": "J. D. Millar",
+            "honorific": "Esq."
+          },
+          "source_region_bbox": [
+            3390,
+            2278,
+            4947,
+            3141
+          ],
+          "region": "steward-column-right"
+        },
+        {
+          "id": "p0001-r06-l003",
+          "text": "S. A. Piper, Esq.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 2,
+              "reading": "S.",
+              "candidates": [
+                "J."
+              ],
+              "reason": "First ornate capital has loop at top and sweeping low lead-in, close to S in St/Saturday; cursive J candidate retained."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "person",
+          "table_cells": {
+            "name": "S. A. Piper",
+            "honorific": "Esq."
+          },
+          "source_region_bbox": [
+            3390,
+            2278,
+            4947,
+            3141
+          ],
+          "region": "steward-column-right"
+        },
+        {
+          "id": "p0001-r06-l004",
+          "text": "Thomas Rose, Esq.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "person",
+          "table_cells": {
+            "name": "Thomas Rose",
+            "honorific": "Esq."
+          },
+          "source_region_bbox": [
+            3390,
+            2278,
+            4947,
+            3141
+          ],
+          "region": "steward-column-right"
+        },
+        {
+          "id": "p0001-r07-l001",
+          "text": "Dinner to be on Table at 6 precisely.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "curving framed flourish",
+              "kind": "type-style",
+              "position": "text along flowing ornamental frame bottom-left",
+              "after": 0,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "line",
+          "source_region_bbox": [
+            353,
+            3117,
+            2226,
+            3550
+          ],
+          "region": "bottom-left-schedule"
+        },
+        {
+          "id": "p0001-r08-l001",
+          "text": "Ticket _ One Guinea.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "low horizontal divider",
+              "kind": "engraved-divider",
+              "position": "short rule at baseline between Ticket and One",
+              "after": 8,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "line",
+          "structural_note": "The small horizontal rule is at baseline rather than midline; underscore transcription reflects position.",
+          "source_region_bbox": [
+            2120,
+            3145,
+            3274,
+            3463
+          ],
+          "region": "bottom-center-price-and-engraver"
+        },
+        {
+          "id": "p0001-r08-l002",
+          "text": "Silvester & Co. ſc: 27. Strand.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 16,
+              "end": 19,
+              "reading": "ſc:",
+              "candidates": [
+                "ſc."
+              ],
+              "reason": "After c in very small engraving credit, lower point is clear; upper small point might be incidental."
+            }
+          ],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "o",
+              "kind": "superscript-letter",
+              "position": "small engraved o raised after C; low point below it",
+              "after": 14,
+              "certainty": "clear",
+              "display": ""
+            },
+            {
+              "form": "ſ",
+              "kind": "letter-form",
+              "position": "elongated descending s in engraver abbreviation",
+              "after": 17,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "imprint",
+          "source_region_bbox": [
+            2120,
+            3145,
+            3274,
+            3463
+          ],
+          "region": "bottom-center-price-and-engraver",
+          "structural_note": "Long-s ſ remains in diplomatic and reading TXT; the tiny punctuation after c is explicitly unresolved, and superscript o annotated."
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.wellcomecollection.org/presentation/b16642557/canvases/b16642557_EPH_1_1B_0002.jp2",
+      "label": "Verso - later marginal notes, no original printed text",
+      "image_sha256": "d69aa9287f339daedf48016979ef4dd6fbda870e6c89105244069e2bd838252c",
+      "state": "reviewed",
+      "note": "Full verso and number crop checked; large dark handwritten digits, not the engraved party information. Upper-right handwritten mark separately checked against image; later price-like notation, no denomination inferred. The remainder of verso is blank aside from extensive buff-colored abrasion/stain, small spots and faint short smudges; no additional legible print or handwriting.",
+      "columns": [
+        {
+          "id": "p0002-r01-l001",
+          "text": "64612",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "paratext",
+          "structural_note": "Later dark handwritten number on verso, near the upper center. Function not asserted.",
+          "source_region_bbox": [
+            2859,
+            296,
+            3987,
+            774
+          ],
+          "region": "later-handwritten-central-number"
+        },
+        {
+          "id": "p0002-r02-l001",
+          "text": "5/-",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "paratext",
+          "structural_note": "Separate later price-like handwritten notation; role and denomination not asserted.",
+          "source_region_bbox": [
+            4354,
+            212,
+            5034,
+            798
+          ],
+          "region": "later-handwritten-price-like-notation"
+        }
+      ]
+    }
+  ],
+  "version_doi": "10.5281/zenodo.25152083",
+  "concept_doi": "10.5281/zenodo.25152082"
+}
